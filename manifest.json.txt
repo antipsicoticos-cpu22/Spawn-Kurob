@@ -1,0 +1,22 @@
+{
+  "name": "Spawn Kurob",
+  "short_name": "Spawn Kurob",
+  "description": "Home, Perfil, Stories e Chat da comunidade Spawn Kurob.",
+  "start_url": "./Spawn_Kurob_Home_Perfil_Chat-v23.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090d",
+  "theme_color": "#ff2a4d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
